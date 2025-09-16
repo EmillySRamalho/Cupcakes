@@ -11,12 +11,19 @@ Um site simples e responsivo para exibir cupcakes deliciosos, com imagens, descr
 
 cupcakes-website/
 │── index.html # Página principal
+
 │── styles.css # Estilos do site
+
 │── img/ # Pasta com imagens
+
 │ ├── icone.png
+
 │ ├── cupcake.jpg
+
 │ ├── morango.jpg
+
 │ ├── baunilha.jpg
+
 │ └── limao.jpg
 
 ## 🎯 Funcionalidades
